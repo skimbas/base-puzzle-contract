@@ -12,7 +12,7 @@ contract BAZA is ERC20 {
     event CheckedIn(address indexed user, uint256 streak, uint256 mintedAmount);
     event TokensClaimed(address indexed user, uint256 amount);
 
-    constructor() ERC20("BAZA", "BZ") {}
+    constructor() ERC20("BAZA", "BAZA") {}
 
     function dailyCheckIn() external {
         uint256 last = lastCheckIn[msg.sender];
