@@ -14,7 +14,7 @@ out/
 # Docs
 docs/
 
-# Dotenv file
-.env
-.env.*
+# Dotenv — block all `.env*` copies; keep example templates committable
+.env*
 !.env.example
+!.env*.example
